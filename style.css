@@ -1,0 +1,53 @@
+body {
+    background: lightblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    color: white;
+}
+.nik{
+    border: 0cm;
+    background-color: pink;
+    text-align: center;
+    color: red;
+    border-radius: 20px;
+    width: auto;
+    height: auto;
+}
+
+.slot-cont {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+    justify-content: center;
+    margin-top: 20px;
+}
+img{
+    width: 80px;
+    height: 80px;
+}
+.cell {
+    width: 100px;
+    height: 100px;
+    background: #88a;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+        cursor: pointer;
+}
+  @media screen and (max-width: 500px) {
+        #slot-cont {
+            grid-template-columns: repeat(3, 70px);
+            grid-template-rows: repeat(3, 70px);
+        }
+        .cell img {
+            width: 55px;
+            height: 55px;
+        }
+    }
